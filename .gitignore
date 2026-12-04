@@ -10,6 +10,15 @@ __pycache__/
 /build/
 *.egg-info/
 .env
+.env.*
+# Local runtime data, OAuth tokens, logs, archives & assistant files
+spotify_auth.json
+config.json
+library.json
+*.log
+*.tar.gz
+.claude/
+CLAUDE.md
 # downloaded media never belongs in the repo
 *.mp3
 *.m4a
